@@ -14,8 +14,8 @@
     "cover": "media/cover.png",
     "author": [
       {
-        "name": "sky-line-a",
-        "bindABAccount": false
+        "name": "skyline",
+        "bindABAccount": true
       }
     ]
   },
