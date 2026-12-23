@@ -1,4 +1,4 @@
-# 极简喝水 (`com.daily.waterlite.vela`)
+# 极简喝水 (`com.skyline.waterlite`)
 
 AstroBox 社区源资源发布仓库。
 
