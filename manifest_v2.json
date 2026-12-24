@@ -5,13 +5,13 @@
     "name": "极简喝水",
     "description": "抬腕一秒记录每日喝水，专为小米手环与手表打造的纯黑 AMOLED 极简喝水助手。\n核心特性：\n1. 工作日与周末自动切换杯量：工作日默认 8×300ml（2400ml），周末自动切换 17×150ml（2550ml），自定义杯量与目标随时可调。\n2. 支持今日法定调休一键覆盖，临时加班或居家休息也能精准统计。\n3. 大字防误触「+1 接水」按钮，达标瞬间震动并全屏变绿反馈，内置最近 7 天饮水历史。\n4. 永久免费、纯本地离线运行，零广告、零联网、不常驻后台。",
     "preview": [
-      "media/preview-1.png",
-      "media/preview-2.png",
-      "media/preview-3.png",
-      "media/preview-4.png"
+      "media/preview-1.jpg",
+      "media/preview-2.jpg",
+      "media/preview-3.jpg",
+      "media/preview-4.jpg"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "cover": "media/cover.jpg",
     "author": [
       {
         "name": "skyline",
